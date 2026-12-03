@@ -1,0 +1,5 @@
+build.log
+chk*.md
+__pycache__/
+.claude/settings.local.json
+.claude/
